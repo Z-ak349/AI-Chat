@@ -1,0 +1,53 @@
+// 主题色
+$primary-color: #6366F1;
+$danger-color: #ff4d4f;
+// 渐变色
+$gradient-color: #8B5CF6;
+// 文字色
+$text-color: #111827;
+// 次文字色
+$text-color-secondary: #6B7280;
+// 辅助文字色
+$sub-text-color: #9CA3AF;
+// 描边色
+$border-color: #E5E7EB;
+// 代码区背景色
+$code-bg-color: #1E1E2E;
+// 选中底色
+$selected-bg-color: #EEF2FF;
+
+// 间距
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+
+// 字体
+$font-size-base: 14px;
+
+// 主题文字样式
+.primary-text {
+  color: $text-color;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+// 栏目字号样式
+.column-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: $text-color;
+}
+
+// 文字体样式
+.body-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: $text-color;
+}
+
+// 辅助说明
+.sub-text {
+  font-size: 12px;
+  font-weight: 400;
+  color: $sub-text-color;
+}
